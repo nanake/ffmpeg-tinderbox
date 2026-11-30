@@ -25,7 +25,7 @@ jobs:
 
       - name: Install the newest Buildah release
         run: |
-          curl -fsSL https://raw.githubusercontent.com/podman-container-tools-community/buildah/main/packaging/apt/buildah.sources |
+          curl -fsSL https://podman-container-tools-community.github.io/distribution/apt/buildah.sources |
           sudo tee /etc/apt/sources.list.d/buildah.sources
           sudo apt update
           sudo apt install buildah
