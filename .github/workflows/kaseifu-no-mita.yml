@@ -56,6 +56,7 @@ jobs:
       - name: Prune buildah cache
         uses: dataaxiom/ghcr-cleanup-action@v1
         with:
-          keep-n-tagged: 380
+          delete-untagged: true
+          keep-n-tagged: 340
           packages: win64-nonfree/cache
           token: ${{ secrets.dodosolsollalasol }}
