@@ -29,7 +29,7 @@ while [[ "$#" -gt 0 ]]; do
 done
 
 REGISTRY="ghcr.io"
-OWNER="${GITHUB_ACTOR:-nanake}"
+OWNER="${GITHUB_REPOSITORY_OWNER:-nanake}"
 OWNER="${OWNER,,}"
 REPO="${GITHUB_REPOSITORY:-nanake/ffmpeg-tinderbox}"
 REPO="${REPO,,}"

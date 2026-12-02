@@ -52,7 +52,7 @@ jobs:
       - name: Image Name
         id: imagename
         run: |
-          IMG="ghcr.io/${GITHUB_ACTOR,,}/${{ matrix.target }}-${{ matrix.variant }}"
+          IMG="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/${{ matrix.target }}-${{ matrix.variant }}"
           echo "image=${IMG/ /-}:latest" >> "$GITHUB_OUTPUT"
           echo "cache=${IMG/ /-}/cache" >> "$GITHUB_OUTPUT"
 
