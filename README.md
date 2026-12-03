@@ -121,6 +121,7 @@ The build environment currently supports the following libraries and features:
 - libfdk-xhe-aac
 - libgme
 - libjxl
+- libklvanc
 - libkvazaar
 - liblc3
 - liblcevc-dec
