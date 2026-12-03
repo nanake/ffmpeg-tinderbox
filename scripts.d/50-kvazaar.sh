@@ -1,7 +1,7 @@
 #!/bin/bash
 
 KVAZAAR_REPO="https://github.com/ultravideo/kvazaar.git"
-KVAZAAR_COMMIT="c997f08c805bd7ec82233654e417e06fe7c83cba"
+KVAZAAR_COMMIT="87bc64ed4852b08bf1a1411429b70e9ed3cab34d"
 
 ffbuild_enabled() {
     return 0

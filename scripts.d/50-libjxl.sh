@@ -1,7 +1,7 @@
 #!/bin/bash
 
 JXL_REPO="https://github.com/libjxl/libjxl.git"
-JXL_COMMIT="12e4bf4087bcfc2a936596cade001f6a1f30b9ef"
+JXL_COMMIT="de64afac610ca850f918264632e003c0aa405668"
 
 ffbuild_enabled() {
     return 0

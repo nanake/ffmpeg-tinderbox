@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBXML2_REPO="https://github.com/GNOME/libxml2.git"
-LIBXML2_COMMIT="21c8223ac091b81d5914c52eb20b1b063e29cb92"
+LIBXML2_COMMIT="9efd021b6b7a7d8fba15386aadf83a5632725463"
 
 ffbuild_enabled() {
     return 0

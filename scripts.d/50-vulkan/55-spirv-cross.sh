@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SPIRV_CROSS_REPO="https://github.com/KhronosGroup/SPIRV-Cross.git"
-SPIRV_CROSS_COMMIT="d72d059caef49e306ba5cadfee40cd29e2401f08"
+SPIRV_CROSS_COMMIT="c8eacd0f807daa80d7c80762eda6343b03f50c9b"
 
 ffbuild_enabled() {
     return 0

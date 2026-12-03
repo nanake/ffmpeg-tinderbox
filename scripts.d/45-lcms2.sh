@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LCMS_REPO="https://github.com/mm2/Little-CMS.git"
-LCMS_COMMIT="261092a3f0026a0f7b3075c5369fe2c647df3ebb"
+LCMS_COMMIT="5fc56f3e989041e2e6d31cc6110839aa888ada5b"
 
 ffbuild_enabled() {
     return 0

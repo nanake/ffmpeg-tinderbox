@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SVT_JPEG_XS_REPO="https://github.com/OpenVisualCloud/SVT-JPEG-XS.git"
-SVT_JPEG_XS_COMMIT="04cd971ad8ba65bb13c13a53021fc3489b0cd44d"
+SVT_JPEG_XS_COMMIT="6fbf74f046ebe1db19345fc46332ddea69afc1c7"
 
 ffbuild_enabled() {
     return 0

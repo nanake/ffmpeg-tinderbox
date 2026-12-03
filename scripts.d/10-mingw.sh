@@ -1,7 +1,7 @@
 #!/bin/bash
 
 MINGW_REPO="https://github.com/mingw-w64/mingw-w64.git"
-MINGW_COMMIT="620cdab3016874a0e40af33ee8834ada54282dfb"
+MINGW_COMMIT="b629d0f7117adea6f9ca70eb620e60ab28368b49"
 
 ffbuild_enabled() {
     [[ $TARGET == win* ]] || return -1

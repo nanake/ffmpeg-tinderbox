@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBSSH_REPO="https://gitlab.com/libssh/libssh-mirror.git"
-LIBSSH_COMMIT="48962d4022e3256213b70408cc41b1e3f761cc6e"
+LIBSSH_COMMIT="5c096b85ef2f11217e9ae10946246121b74ce1aa"
 
 ffbuild_enabled() {
     return 0

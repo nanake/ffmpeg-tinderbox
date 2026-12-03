@@ -1,7 +1,7 @@
 #!/bin/bash
 
 VMAF_REPO="https://github.com/Netflix/vmaf.git"
-VMAF_COMMIT="cf677baaa039723876fff8c2677164f25102e684"
+VMAF_COMMIT="69c81c9f5d21a2dbc272d80bb0ddbe3dc6b94a06"
 
 ffbuild_enabled() {
     return 0
