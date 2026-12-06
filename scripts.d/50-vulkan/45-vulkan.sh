@@ -1,20 +1,23 @@
 #!/bin/bash
 
-VULKAN_REPO="https://github.com/BtbN/Vulkan-Shim-Loader.git"
-VULKAN_COMMIT="65b3936528cd92eb4ea3de485d03f858a3850484"
+VULKAN_SHIM_REPO="https://github.com/BtbN/Vulkan-Shim-Loader.git"
+VULKAN_SHIM_COMMIT="65b3936528cd92eb4ea3de485d03f858a3850484"
+
+VULKAN_HEADERS_REPO="https://github.com/KhronosGroup/Vulkan-Headers.git"
+VULKAN_HEADERS_COMMIT="v1.4.369"
+VULKAN_HEADERS_TAGFILTER="v?.*.*"
 
 ffbuild_enabled() {
     return 0
 }
 
 ffbuild_dockerbuild() {
-    git-mini-clone "$VULKAN_REPO" "$VULKAN_COMMIT" vulkan
+    git-mini-clone "$VULKAN_SHIM_REPO" "$VULKAN_SHIM_COMMIT" vulkan
     cd vulkan
 
-    # Update Vulkan-Headers to the latest commit
-    git submodule update --init --remote
-
+    git-mini-clone "$VULKAN_HEADERS_REPO" "$VULKAN_HEADERS_COMMIT" Vulkan-Headers
     cd Vulkan-Headers
+
     mkdir build && cd build
 
     cmake \
