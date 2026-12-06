@@ -2,8 +2,10 @@ name: I am Mita, Your Housekeeper # 家政婦のミタ
 
 on:
   schedule:
-    - cron: '0 23 * * TUE' # Runs at 08:00 Tokyo time every Wednesday ⌚
-    - cron: '0 23 27 * *' # Runs at 08:00 Tokyo time on day-of-month 28 🗓️
+    - cron: '0 8 * * TUE' # Runs at 08:00 Tokyo time every Wednesday ⌚
+      timezone: "Asia/Tokyo"
+    - cron: '0 8 27 * *' # Runs at 08:00 Tokyo time on day-of-month 28 🗓️
+      timezone: "Asia/Tokyo"
 
   workflow_dispatch:
     inputs:
