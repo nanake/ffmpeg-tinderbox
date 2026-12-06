@@ -4,7 +4,7 @@ VULKAN_SHIM_REPO="https://github.com/BtbN/Vulkan-Shim-Loader.git"
 VULKAN_SHIM_COMMIT="65b3936528cd92eb4ea3de485d03f858a3850484"
 
 VULKAN_HEADERS_REPO="https://github.com/KhronosGroup/Vulkan-Headers.git"
-VULKAN_HEADERS_COMMIT="v1.4.369"
+VULKAN_HEADERS_COMMIT="v1.4.370"
 VULKAN_HEADERS_TAGFILTER="v?.*.*"
 
 ffbuild_enabled() {
