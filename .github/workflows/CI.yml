@@ -104,12 +104,14 @@ jobs:
           exit "$rc"
 
       - name: Push image to GHCR
-        uses: redhat-actions/push-to-registry@v3
-        with:
-          tags: ${{ steps.imagename.outputs.image }}
-          extra-args: |
-            --compression-format zstd
-            --compression-level 7
+        env:
+          image: ${{ steps.imagename.outputs.image }}
+        run: |
+          buildah push \
+            --compression-format zstd \
+            --compression-level 7 \
+            "$image" \
+            docker://"$image"
 
   ffmpeg_latest:
     name: Get FFmpeg latest commit
