@@ -20,7 +20,7 @@ on:
 
 jobs:
   prune_old_releases:
-    if: github.event.schedule == '0 23 * * TUE' || github.event.inputs.prune_tags == 'true'
+    if: github.event.schedule == '0 8 * * TUE' || github.event.inputs.prune_tags == 'true'
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout
@@ -32,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
   prune_untagged_pkgs:
-    if: github.event.schedule == '0 23 27 * *' || github.event.inputs.prune_pkgs == 'true'
+    if: github.event.schedule == '0 8 27 * *' || github.event.inputs.prune_pkgs == 'true'
     runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
