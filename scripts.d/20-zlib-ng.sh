@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ZLIB_REPO="https://github.com/zlib-ng/zlib-ng.git"
-ZLIB_COMMIT="82b3e7605244891025a20bbb33a1046ef6c6383c"
+ZLIB_COMMIT="0f17ce75ce962703058faee49c8b46a740f0926c"
 
 ffbuild_enabled() {
     return 0

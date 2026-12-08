@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBRIST_REPO="https://code.videolan.org/rist/librist.git"
-LIBRIST_COMMIT="a911bee8904d88beb1ccd3349ff9a3de1cadc1a6"
+LIBRIST_COMMIT="7a76b969a7aae01532d903abb0f6bdb1a8a60ad6"
 
 ffbuild_enabled() {
     return 0

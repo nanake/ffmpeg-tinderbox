@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DAV1D_REPO="https://github.com/videolan/dav1d.git"
-DAV1D_COMMIT="55ebf6342c95b8a27cdcea89aec315a153e3688e"
+DAV1D_COMMIT="c3c3000b24cf59017a44506624ce7151ba4ec691"
 
 ffbuild_enabled() {
     return 0

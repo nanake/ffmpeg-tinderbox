@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBPSL_REPO="https://github.com/rockdaboot/libpsl.git"
-LIBPSL_COMMIT="491a7a7d44098ea5b4c7f5d982c7c06f67d92123"
+LIBPSL_COMMIT="06ea770deae17bb2bd4551d3390fe2ef53826a22"
 
 ffbuild_enabled() {
     return 0

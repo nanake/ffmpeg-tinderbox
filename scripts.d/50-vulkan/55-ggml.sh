@@ -1,7 +1,7 @@
 #!/bin/bash
 
 GGML_REPO="https://github.com/ggml-org/ggml.git"
-GGML_COMMIT="bb877c0c51f38c52ee2d5e41d58e3d0c20f3fed4"
+GGML_COMMIT="4b326040f9303c302abf1ab9703261be2286b167"
 
 ffbuild_enabled() {
     return 0

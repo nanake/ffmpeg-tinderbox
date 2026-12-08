@@ -1,7 +1,7 @@
 #!/bin/bash
 
 OPENAL_REPO="https://github.com/kcat/openal-soft.git"
-OPENAL_COMMIT="9a2455159bce24c12141009636f1e1fcbd66bc42"
+OPENAL_COMMIT="f9745d2810f7bb7d41185f1976128c3732deca47"
 
 ffbuild_enabled() {
     return 0

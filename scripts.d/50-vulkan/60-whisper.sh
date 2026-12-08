@@ -1,7 +1,7 @@
 #!/bin/bash
 
 WHISPER_REPO="https://github.com/ggml-org/whisper.cpp.git"
-WHISPER_COMMIT="197887742188b0ca0368e350b6815e57a80e1375"
+WHISPER_COMMIT="45acbbae461c975622bdb6093176b6ddabd1b9ff"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 XZ_REPO="https://github.com/tukaani-project/xz.git"
-XZ_COMMIT="c5257f9d7e8af4282f6455aadaff34a95e92b159"
+XZ_COMMIT="59fe283691c0d18793e3aad43cdf45ea700a3972"
 
 ffbuild_enabled() {
     return 0

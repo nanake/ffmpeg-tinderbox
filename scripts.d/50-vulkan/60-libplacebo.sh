@@ -1,7 +1,7 @@
 #!/bin/bash
 
 PLACEBO_REPO="https://github.com/haasn/libplacebo.git"
-PLACEBO_COMMIT="40a885d63faf387477bddc62f2a147939eea9d3d"
+PLACEBO_COMMIT="15641865ddb3efa284edc3e323d46e6e91ac0c94"
 
 ffbuild_enabled() {
     return 0

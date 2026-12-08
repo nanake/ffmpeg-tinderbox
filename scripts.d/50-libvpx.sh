@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBVPX_REPO="https://github.com/webmproject/libvpx.git"
-LIBVPX_COMMIT="e17e3a07e42d297207ab573d8890f1a6c6df7b63"
+LIBVPX_COMMIT="ae5ba64a703f7170b9f285615216de434ddaad48"
 
 ffbuild_enabled() {
     return 0

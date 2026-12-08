@@ -1,7 +1,7 @@
 #!/bin/bash
 
 HARFBUZZ_REPO="https://github.com/harfbuzz/harfbuzz.git"
-HARFBUZZ_COMMIT="2a992dd7a061806e6e502514f4f8844935735fc7"
+HARFBUZZ_COMMIT="455633725467978788ac9742984d4fa23675aa44"
 
 ffbuild_enabled() {
     return 0

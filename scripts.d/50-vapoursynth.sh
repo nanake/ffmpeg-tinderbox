@@ -1,7 +1,7 @@
 #!/bin/bash
 
 VAPOURSYNTH_REPO="https://github.com/vapoursynth/vapoursynth.git"
-VAPOURSYNTH_COMMIT="21ffd37f8e951fa7d6921b05d9a41415bd118a33"
+VAPOURSYNTH_COMMIT="e70cd6319ec988aa9786b799fc450fe933f6754d"
 
 
 ffbuild_enabled() {

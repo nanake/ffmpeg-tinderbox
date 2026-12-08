@@ -1,7 +1,7 @@
 #!/bin/bash
 
 NGTCP2_REPO="https://github.com/ngtcp2/ngtcp2.git"
-NGTCP2_COMMIT="4f7affe5723648a7ab75dff0e4683e06a83f8460"
+NGTCP2_COMMIT="0836bfb390c22fb3c08cdc84b02a7b2bcb0901e2"
 
 ffbuild_enabled() {
     return 0
