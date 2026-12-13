@@ -3,6 +3,9 @@
 JXL_REPO="https://github.com/libjxl/libjxl.git"
 JXL_COMMIT="00f73b0d59f82622dfe21cc8937e132bc0165cba"
 
+HIGHWAY_REPO="https://github.com/google/highway.git"
+HIGHWAY_COMMIT="0726824ed51f0703729a438b56a4d58a0337be3c"
+
 ffbuild_enabled() {
     return 0
 }
@@ -11,7 +14,7 @@ ffbuild_dockerbuild() {
     git-mini-clone "$JXL_REPO" "$JXL_COMMIT" jxl
     cd jxl
 
-    git submodule update --init --recursive --depth 1 --recommend-shallow third_party/highway
+    git-mini-clone "$HIGHWAY_REPO" "$HIGHWAY_COMMIT" third_party/highway
 
     mkdir build && cd build
 
