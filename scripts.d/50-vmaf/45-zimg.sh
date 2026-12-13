@@ -11,7 +11,7 @@ ffbuild_dockerbuild() {
     git-mini-clone "$ZIMG_REPO" "$ZIMG_COMMIT" zimg
     cd zimg
 
-    git submodule update --init --recursive --depth 1
+    git submodule update --init --depth 1 graphengine
 
     ./autogen.sh
 
