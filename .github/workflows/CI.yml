@@ -146,16 +146,9 @@ jobs:
         env:
           FFMPEG_COMMIT: ${{ needs.ffmpeg_latest.outputs.commit }}
 
-      - name: Replace spaces in artifact name
-        id: artifact
-        run: |
-          REF="${{ matrix.target }}-${{ matrix.variant }}"
-          echo "name=${REF// /-}" >> "$GITHUB_OUTPUT"
-
       - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
-          name: ffmpeg-${{ steps.artifact.outputs.name }}
           path: artifacts/
           retention-days: 1
           archive: false
