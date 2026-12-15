@@ -11,6 +11,10 @@ ffbuild_dockerbuild() {
     git-mini-clone "$DVDNAV_REPO" "$DVDNAV_COMMIT" dvdnav
     cd dvdnav
 
+    # FIXME: remove once merge
+    # https://code.videolan.org/videolan/libdvdnav/-/merge_requests/64
+    sed -i "/'-mno-ms-bitfields'/d" meson.build
+
     mkdir build && cd build
 
     local myconf=(
