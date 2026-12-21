@@ -33,6 +33,6 @@ ffbuild_dockerbuild() {
     # For some reason, these lack the lib prefix
     shopt -s nullglob
     for libfile in "$FFBUILD_PREFIX"/lib/ggml*.a; do
-        mv "${libfile}" "$(dirname "${libfile}")/lib$(basename "${libfile}")"
+        ln -sf "$(basename "${libfile}")" "$(dirname "${libfile}")/lib$(basename "${libfile}")"
     done
 }
