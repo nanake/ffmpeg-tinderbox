@@ -41,4 +41,14 @@ ffbuild_dockerbuild() {
     echo "Libs: -lstdc++" >> "$FFBUILD_PREFIX"/lib/pkgconfig/shaderc_combined.pc
 
     cp "$FFBUILD_PREFIX"/lib/pkgconfig/{shaderc_combined,shaderc}.pc
+
+    cat > "$FFBUILD_PREFIX/lib/pkgconfig/SPIRV-Tools.pc" <<EOF
+prefix=$FFBUILD_PREFIX
+includedir=\${prefix}/include
+
+Name: SPIRV-Tools
+Description: SPIRV-Tools (bundled in libshaderc_combined)
+Version: 2026.4
+Cflags: -I\${includedir}
+EOF
 }

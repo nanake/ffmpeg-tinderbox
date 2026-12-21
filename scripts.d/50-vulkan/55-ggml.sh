@@ -7,18 +7,13 @@ ffbuild_enabled() {
     return 0
 }
 
-ffbuild_dockerstage() {
-    to_df "RUN --mount=type=bind,src=${SELF},dst=/stage.sh --mount=type=bind,src=patches/ggml,dst=/patches run_stage /stage.sh ${SELF}"
-}
-
 ffbuild_dockerbuild() {
     git-mini-clone "$GGML_REPO" "$GGML_COMMIT" ggml
     cd ggml
 
-    for patch in /patches/*.patch; do
-        echo "Applying $patch"
-        git am "$patch"
-    done
+    # FIXME: remove once PR#1723 merged
+    git fetch "$GGML_REPO" pull/1723/head
+    git cherry-pick FETCH_HEAD
 
     mkdir build && cd build
 
@@ -34,7 +29,7 @@ ffbuild_dockerbuild() {
         -DBUILD_SHARED_LIBS=OFF \
         -DGGML_{ALL_WARNINGS,BUILD_{EXAMPLES,TESTS},CCACHE,NATIVE}=OFF \
         -DGGML_{AVX,AVX2,BMI2,F16C,FMA,SSE42,STATIC,VULKAN}=ON \
-        -DGGML_VULKAN_SHADERC_PREFIX="$FFBUILD_PREFIX" \
+        -DGGML_VULKAN_SHADERC_SYSTEM=ON \
         -GNinja \
         ..
     ninja -j"$(nproc)"
