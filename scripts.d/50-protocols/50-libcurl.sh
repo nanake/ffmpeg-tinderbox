@@ -1,7 +1,7 @@
 #!/bin/bash
 
 CURL_REPO="https://github.com/curl/curl.git"
-CURL_COMMIT="247091fdf1c253e17d6e35fef513adab4a786ce3"
+CURL_COMMIT="1aa42d942ba5b21048dba9d09c2cb3cfa52193c2"
 
 ffbuild_enabled() {
     return 0

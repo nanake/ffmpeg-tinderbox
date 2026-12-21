@@ -1,7 +1,7 @@
 #!/bin/bash
 
 OPUS_REPO="https://github.com/xiph/opus.git"
-OPUS_COMMIT="2afd6616181997fe1200c3640d6ee1dd0efca2e4"
+OPUS_COMMIT="02ba31e11009478dfde4a0604f2e56a8cefd7548"
 
 ffbuild_enabled() {
     return 0

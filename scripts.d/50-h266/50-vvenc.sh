@@ -1,7 +1,7 @@
 #!/bin/bash
 
 VVENC_REPO="https://github.com/fraunhoferhhi/vvenc.git"
-VVENC_COMMIT="515e951926a99c75bf3b3cebc0d742e643010b02"
+VVENC_COMMIT="3f5cf333acc67265447b15a5a907c238063155e8"
 
 ffbuild_enabled() {
     return 0

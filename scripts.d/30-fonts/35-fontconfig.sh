@@ -1,7 +1,7 @@
 #!/bin/bash
 
 FC_REPO="https://gitlab.freedesktop.org/fontconfig/fontconfig.git"
-FC_COMMIT="2be020f4742399522b8a4cb8e8146dd1d6fe7656"
+FC_COMMIT="604b8d9249f31af9b8e576e2e1536e5bffc3db0d"
 
 ffbuild_enabled() {
     return 0

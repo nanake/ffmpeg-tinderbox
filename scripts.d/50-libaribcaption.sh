@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ARIBCAPTION_REPO="https://github.com/xqq/libaribcaption.git"
-ARIBCAPTION_COMMIT="c7f8d51f83a4f8c55232d95e451a8d4166adec55"
+ARIBCAPTION_COMMIT="f1fb3be467dab1418a114439e2e74924d93bfbb0"
 
 ffbuild_enabled() {
     return 0

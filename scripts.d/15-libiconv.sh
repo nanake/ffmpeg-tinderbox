@@ -2,10 +2,10 @@
 
 # https://git.savannah.gnu.org/gitweb/?p=libiconv.git
 LIBICONV_REPO="https://github.com/nanake/libiconv.git"
-LIBICONV_COMMIT="baaba39736e3b498e1597bf0e5e899b1f753fb01"
+LIBICONV_COMMIT="71d2eed23e94264abb1fff81a2caedff0a6ce170"
 
 GNULIB_REPO="https://github.com/coreutils/gnulib.git"
-GNULIB_COMMIT="e6afa9106bfdc640aec70d9bc3f2cafc323d084c"
+GNULIB_COMMIT="6a9e2aa0c36f82c8b94dc7f80c2983a8ad326fc7"
 
 ffbuild_enabled() {
     return 0

@@ -1,10 +1,10 @@
 #!/bin/bash
 
 JXL_REPO="https://github.com/libjxl/libjxl.git"
-JXL_COMMIT="00f73b0d59f82622dfe21cc8937e132bc0165cba"
+JXL_COMMIT="191cf7e134add38459a460624ddb5fe7a16a176c"
 
 HIGHWAY_REPO="https://github.com/google/highway.git"
-HIGHWAY_COMMIT="0726824ed51f0703729a438b56a4d58a0337be3c"
+HIGHWAY_COMMIT="ace37789586c74f28840d3fabe3078cf04762423"
 
 ffbuild_enabled() {
     return 0

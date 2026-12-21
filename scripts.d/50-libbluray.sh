@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBBLURAY_REPO="https://code.videolan.org/videolan/libbluray.git"
-LIBBLURAY_COMMIT="9a9f9c7c10c911dcf5bb95548947b5047c72159d"
+LIBBLURAY_COMMIT="c0aaaab2150192aa329dd11c5531db545e5d902b"
 
 ffbuild_enabled() {
     return 0

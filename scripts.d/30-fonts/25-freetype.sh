@@ -1,7 +1,7 @@
 #!/bin/bash
 
 FREETYPE_REPO="https://github.com/freetype/freetype.git"
-FREETYPE_COMMIT="cee8c45a74ccf249caad9d926d0d8f11e283f5c8"
+FREETYPE_COMMIT="414618eae9cde95ded2e93b6f6493b9dcff9282b"
 
 ffbuild_enabled() {
     return 0

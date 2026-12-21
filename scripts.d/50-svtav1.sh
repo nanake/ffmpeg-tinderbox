@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SVTAV1_REPO="https://github.com/AOMediaCodec/SVT-AV1.git"
-SVTAV1_COMMIT="6e501d7c7e978349eeab45a5c1d43a226395cd5b"
+SVTAV1_COMMIT="997cac9ccb55ca91e763019df61d89e5981a490e"
 
 ffbuild_enabled() {
     return 0

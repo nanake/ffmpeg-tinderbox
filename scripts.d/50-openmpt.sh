@@ -1,7 +1,7 @@
 #!/bin/bash
 
 OPENMPT_REPO="https://github.com/OpenMPT/openmpt.git"
-OPENMPT_COMMIT="028221e01c886767d2d52b49389c40898c327117"
+OPENMPT_COMMIT="a9b9a45bda88a37ba592fa4d8ec298cb063649f4"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DVDNAV_REPO="https://github.com/nanake/libdvdnav.git"
-DVDNAV_COMMIT="8147ccd35e5aae4afdd21171cf7b6b4d8f179d28"
+DVDNAV_COMMIT="054110d196511771791b30183e9a5d0838ad0b5b"
 
 ffbuild_enabled() {
     return 0

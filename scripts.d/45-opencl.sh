@@ -1,10 +1,10 @@
 #!/bin/bash
 
 HEADERS_REPO="https://github.com/KhronosGroup/OpenCL-Headers.git"
-HEADERS_COMMIT="669be0b6da0d23988025586045d9514d5a893bcd"
+HEADERS_COMMIT="7bb4d0f409b4f8087e1a978f67f508d6fe9f2e7f"
 
 LOADER_REPO="https://github.com/KhronosGroup/OpenCL-ICD-Loader.git"
-LOADER_COMMIT="59a8596dd1a5bc8d68d3a75ce1dfeb71079895c7"
+LOADER_COMMIT="0681b9e7c4dca4ce378cf09dbf299de28ff545ac"
 
 ffbuild_enabled() {
     return 0

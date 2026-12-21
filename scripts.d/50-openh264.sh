@@ -1,7 +1,7 @@
 #!/bin/bash
 
 OPENH264_REPO="https://github.com/cisco/openh264.git"
-OPENH264_COMMIT="78783f195ce116ecbaea83f7fac0ea8a355518b5"
+OPENH264_COMMIT="d6f1960cdd746f6dc2702d90a4162d483b932782"
 
 ffbuild_enabled() {
     return 0

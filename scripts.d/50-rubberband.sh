@@ -1,7 +1,7 @@
 #!/bin/bash
 
 RUBBERBAND_REPO="https://github.com/breakfastquay/rubberband.git"
-RUBBERBAND_COMMIT="e4296ac80b1170018a110bc326fd0d45a0eb27d6"
+RUBBERBAND_COMMIT="da48b9ac0961c3ce31b85ee3f51473e1300a86fa"
 
 ffbuild_enabled() {
     return 0

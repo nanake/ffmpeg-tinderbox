@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SRT_REPO="https://github.com/Haivision/srt.git"
-SRT_COMMIT="ebfb9f02e7dbf476ed1d147fb29153a89281cc4c"
+SRT_COMMIT="562958a9947b6fb08cdd5cf4a5b6698dcd7afa36"
 
 ffbuild_enabled() {
     return 0
