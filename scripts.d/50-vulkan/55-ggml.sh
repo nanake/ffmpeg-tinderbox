@@ -13,13 +13,18 @@ ffbuild_dockerbuild() {
 
     mkdir build && cd build
 
+    # vulkan-shaders-gen requires the host compiler g++ and its libstdc++.a
+    # which is not available yet. In fact, vulkan-shaders-gen is a host tool,
+    # hence, no need for static linking.
+    unset CXXFLAGS LDFLAGS
+
     cmake \
         -DCMAKE_TOOLCHAIN_FILE="$FFBUILD_CMAKE_TOOLCHAIN" \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX="$FFBUILD_PREFIX" \
         -DBUILD_SHARED_LIBS=OFF \
         -DGGML_{ALL_WARNINGS,BUILD_{EXAMPLES,TESTS},CCACHE,NATIVE}=OFF \
-        -DGGML_{AVX,AVX2,BMI2,F16C,FMA,SSE42,STATIC}=ON \
+        -DGGML_{AVX,AVX2,BMI2,F16C,FMA,SSE42,STATIC,VULKAN}=ON \
         -GNinja \
         ..
     ninja -j"$(nproc)"
