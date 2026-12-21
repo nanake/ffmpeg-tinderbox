@@ -33,6 +33,10 @@ ffbuild_dockerbuild() {
     install -Dm644 libshaderc/libshaderc_combined.a "$FFBUILD_PREFIX/lib/libshaderc_combined.a"
     install -Dm644 shaderc_combined.pc "$FFBUILD_PREFIX/lib/pkgconfig/shaderc_combined.pc"
     install -Dm644 -t "$FFBUILD_PREFIX/include/shaderc" ../libshaderc/include/shaderc/*.h ../libshaderc/include/shaderc/*.hpp
+    install -Dm644 ../third_party/spirv-tools/include/spirv-tools/libspirv.h \
+        "$FFBUILD_PREFIX/include/spirv-tools/libspirv.h"
+    install -Dm644 ../third_party/spirv-headers/include/spirv/unified1/spirv.hpp \
+        "$FFBUILD_PREFIX/include/spirv/unified1/spirv.hpp"
 
     echo "Libs: -lstdc++" >> "$FFBUILD_PREFIX"/lib/pkgconfig/shaderc_combined.pc
 
