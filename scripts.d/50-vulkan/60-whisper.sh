@@ -30,7 +30,7 @@ ffbuild_dockerbuild() {
     sed -i "s/^\(Libs:\).*$/\1 -L\${libdir} -lwhisper/" "$FFBUILD_PREFIX"/lib/pkgconfig/whisper.pc
     {
         echo "Cflags.private: -fopenmp"
-        echo "Libs.private: -lggml -lggml-base -lggml-cpu -lggml-vulkan -lstdc++"
+        echo "Libs.private: -lggml -lggml-base -lggml-cpu -lggml-vulkan -lshaderc_combined -lstdc++"
         echo "Requires: vulkan"
     } >> "$FFBUILD_PREFIX"/lib/pkgconfig/whisper.pc
 }
