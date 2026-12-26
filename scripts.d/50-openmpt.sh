@@ -14,7 +14,9 @@ ffbuild_dockerbuild() {
     local myconf=(
         PREFIX="$FFBUILD_PREFIX"
         CONFIG=mingw-w64
-        CXXSTDLIB_PCLIBSPRIVATE="-lstdc++"
+        OPTIMIZE=default
+        STDCXX=c++17
+        CXXSTDLIB_PCLIBSPRIVATE=-lstdc++
         STATIC_LIB=1
         SHARED_LIB=0
         DYNLINK=0
@@ -23,7 +25,6 @@ ffbuild_dockerbuild() {
         IN_OPENMPT=0
         XMP_OPENMPT=0
         DEBUG=0
-        OPTIMIZE=1
         TEST=0
         MODERN=1
         FORCE_DEPS=1
