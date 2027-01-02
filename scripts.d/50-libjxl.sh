@@ -4,7 +4,7 @@ JXL_REPO="https://github.com/libjxl/libjxl.git"
 JXL_COMMIT="191cf7e134add38459a460624ddb5fe7a16a176c"
 
 HIGHWAY_REPO="https://github.com/google/highway.git"
-HIGHWAY_COMMIT="ace37789586c74f28840d3fabe3078cf04762423"
+HIGHWAY_COMMIT="09c104a2c48e2e7f60ddb7c76b1b608b7a288254"
 
 ffbuild_enabled() {
     return 0

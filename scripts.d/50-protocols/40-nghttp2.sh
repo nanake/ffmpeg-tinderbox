@@ -1,7 +1,7 @@
 #!/bin/bash
 
 NGHTTP2_REPO="https://github.com/nghttp2/nghttp2.git"
-NGHTTP2_COMMIT="6a31f6910e193f8e5e31776325b75ed05dfa2681"
+NGHTTP2_COMMIT="4d0725b62fd4c1b9d950340a5e469a8ffb44a671"
 
 ffbuild_enabled() {
     return 0

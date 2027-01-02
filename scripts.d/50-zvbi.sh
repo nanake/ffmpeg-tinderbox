@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ZVBI_REPO="https://github.com/zapping-vbi/zvbi.git"
-ZVBI_COMMIT="34bb6f660c5c1bacd4a66cc7b22311e4ca3c1ab5"
+ZVBI_COMMIT="a7a1db62b7729c9023fbcbae3cc00d1361748833"
 
 ffbuild_enabled() {
     return 0

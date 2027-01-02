@@ -1,7 +1,7 @@
 #!/bin/bash
 
 OPENAPV_REPO="https://github.com/AcademySoftwareFoundation/openapv.git"
-OPENAPV_COMMIT="3f0291391dbb1fbc27229b2543aad4ce778b0d72"
+OPENAPV_COMMIT="bf943d87f944da05cd5ab89df05f79b54f145113"
 
 ffbuild_enabled() {
     return 0

@@ -5,7 +5,7 @@ LIBICONV_REPO="https://github.com/nanake/libiconv.git"
 LIBICONV_COMMIT="71d2eed23e94264abb1fff81a2caedff0a6ce170"
 
 GNULIB_REPO="https://github.com/coreutils/gnulib.git"
-GNULIB_COMMIT="6a9e2aa0c36f82c8b94dc7f80c2983a8ad326fc7"
+GNULIB_COMMIT="fa83dbc00c62bc09e1e59879a6235810a20c4791"
 
 ffbuild_enabled() {
     return 0

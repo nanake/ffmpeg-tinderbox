@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ASS_REPO="https://github.com/libass/libass.git"
-ASS_COMMIT="cd8fce77b7d7886cee431d8a8b168779df518596"
+ASS_COMMIT="09cf8a213e6e758f65948e6376bde7a1019a0451"
 
 ffbuild_enabled() {
     return 0

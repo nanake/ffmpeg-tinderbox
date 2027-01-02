@@ -1,7 +1,7 @@
 #!/bin/bash
 
 BROTLI_REPO="https://github.com/google/brotli.git"
-BROTLI_COMMIT="717514a67b3f8abf53365d4471a102a60fff8ef5"
+BROTLI_COMMIT="eb91887887564007363be8e098a1809bae3967b0"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SHADERC_REPO="https://github.com/google/shaderc.git"
-SHADERC_COMMIT="159cccb8c9cd6df56050da7c9c8b205c51c878ed"
+SHADERC_COMMIT="3a6c74a0bd91523d55f9b7a134a5e87a353743c1"
 
 ffbuild_enabled() {
     return 0

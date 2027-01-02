@@ -1,7 +1,7 @@
 #!/bin/bash
 
 X265_REPO="https://github.com/Multicorewareinc/x265.git"
-X265_COMMIT="03b580390cc9dd42cdf98bde0d29bd2022087e8c"
+X265_COMMIT="e56be9d796116b69c4331611fb738a31fb412480"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1

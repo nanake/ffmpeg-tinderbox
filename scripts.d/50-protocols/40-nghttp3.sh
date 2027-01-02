@@ -1,7 +1,7 @@
 #!/bin/bash
 
 NGHTTP3_REPO="https://github.com/ngtcp2/nghttp3.git"
-NGHTTP3_COMMIT="9f2c6106d253655de74b3ac5283e5be36100c90a"
+NGHTTP3_COMMIT="c0d7439ca857c5b15ca8fd4ecd5699e378d89c0a"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 WEBP_REPO="https://github.com/webmproject/libwebp.git"
-WEBP_COMMIT="1e247084a514122411806e501c0edd809750e7d1"
+WEBP_COMMIT="c5f0949192bac39ea19433f76b18731c12fb532b"
 
 ffbuild_enabled() {
     return 0

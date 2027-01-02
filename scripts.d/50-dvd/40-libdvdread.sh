@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DVDREAD_REPO="https://github.com/nanake/libdvdread.git"
-DVDREAD_COMMIT="64e2c1fabac7daa69ba09730ef4b6b885b95ddcc"
+DVDREAD_COMMIT="5185dfa272e9a236b62d813ddcbb0be32b96dc9b"
 
 ffbuild_enabled() {
     return 0

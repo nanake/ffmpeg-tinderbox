@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBVA_REPO="https://github.com/intel/libva.git"
-LIBVA_COMMIT="20c92c8a306e9a72bc2985ee81f95447f4a1416e"
+LIBVA_COMMIT="ef55beca983c7a6b0fa43ca6ae45a5a8e27a5a42"
 
 ffbuild_enabled() {
     return 0

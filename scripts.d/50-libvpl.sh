@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LIBVPL_REPO="https://github.com/intel/libvpl.git"
-LIBVPL_COMMIT="ec718e8ede859f16d29c3cdeba3a3025031bc83d"
+LIBVPL_COMMIT="614c133fb0996eb3058af8ad297cbe7c8db01b31"
 
 ffbuild_enabled() {
     return 0

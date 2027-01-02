@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ZSTD_REPO="https://github.com/facebook/zstd.git"
-ZSTD_COMMIT="6b69fd7c7df1e3568d25217e1f1ca14e128c5718"
+ZSTD_COMMIT="9943ea1f2693dc150750b9b90ab728544431091d"
 
 ffbuild_enabled() {
     return 0

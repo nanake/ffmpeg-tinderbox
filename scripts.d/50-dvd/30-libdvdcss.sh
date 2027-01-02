@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DVDCSS_REPO="https://github.com/nanake/libdvdcss.git"
-DVDCSS_COMMIT="811ce97a1d4d1c9d936f4b2707f533a9ef768251"
+DVDCSS_COMMIT="7297dc120a213e4e3d13e03001acc54c8eae000b"
 
 ffbuild_enabled() {
     return 0
