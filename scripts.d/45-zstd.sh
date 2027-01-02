@@ -11,10 +11,6 @@ ffbuild_dockerbuild() {
     git-mini-clone "$ZSTD_REPO" "$ZSTD_COMMIT" zstd
     cd zstd
 
-    # zstd touches C++ compiler if it is set in toolchain, even for a C-only build
-    # https://github.com/facebook/zstd/pull/4810
-    sed -i 's/LANGUAGES C /LANGUAGES C CXX /' build/cmake/CMakeLists.txt
-
     mkdir cmbuild && cd cmbuild
 
      cmake \
